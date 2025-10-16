@@ -1,0 +1,223 @@
+.sso-page {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  
+  .sso-container {
+    flex: 1; /* expands to push footer down */
+    max-width: 1200px;
+    margin: 40px auto;   /* centers horizontally */
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* centers content inside */
+  }
+  
+  .apps-grid {
+    display: flex;
+    flex-wrap: wrap;              /* wrap to next line if screen is smaller */
+    justify-content: center;      /* center horizontally */
+    gap: 30px;
+    width: 100%;                  /* prevent shrinking */
+    max-width: 1000px;            /* optional: limit row width */
+  }
+  
+  
+  .footer {
+    margin-top: 0; /* remove margin-top */
+    background: linear-gradient(135deg, #00f5d4, #00bbf9, #4361ee, #7209b7);
+    color: white;
+    padding: 40px 20px 20px;
+    border-radius: 16px 16px 0 0;
+    box-shadow: 0 -6px 20px rgba(0,0,0,0.1);
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  
+  .sso-container h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, #00f5d4, #00bbf9, #4361ee, #7209b7);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  .subtitle {
+    font-size: 1.2rem;
+    color: #555;
+    margin: 10px 0 40px;
+  }
+  
+  /* Responsive grid for apps */
+  
+  
+  /* App card styling */
+  .app-card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 30px 20px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .app-card:hover {
+    transform: translateY(-8px) scale(1.05);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+  }
+  
+  .app-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+  }
+  
+  .app-card h2 {
+    margin: 10px 0;
+    font-size: 1.5rem;
+  }
+  
+  .app-card p {
+    font-size: 0.95rem;
+    color: #555;
+    margin-bottom: 20px;
+  }
+  
+  .app-card button {
+    background: linear-gradient(135deg, #00f5d4, #00bbf9, #4361ee, #7209b7);
+    border: none;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+  }
+  
+  .app-card button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(135deg, #7209b7, #4361ee, #00bbf9, #00f5d4);
+  }
+  
+  /* Footer styles */
+  
+  
+  .footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+    max-width: 1200px;
+    margin: auto;
+  }
+  
+  .footer-section {
+    flex: 1;
+    min-width: 200px;
+  }
+  
+  .footer-section h5 {
+    margin-bottom: 12px;
+  }
+  
+  .footer-section ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .footer-section ul li {
+    cursor: pointer;
+    margin-bottom: 8px;
+    color: #333;
+  }
+  
+  .footer-section ul li:hover {
+    color: #7209b7;
+  }
+  
+  .social-icons a {
+    display: inline-block;
+    margin-right: 12px;
+    text-decoration: none;
+    color: #333;
+  }
+  
+  .social-icons a:hover {
+    color: #7209b7;
+  }
+  
+  .footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    color: #555;
+  }
+  
+  /* Footer */
+.footer {
+    margin-top: 60px;
+    background: linear-gradient(135deg, #00f5d4, #00bbf9, #4361ee, #7209b7);
+    color: white;
+    padding: 40px 20px 20px;
+    border-radius: 16px 16px 0 0;
+    box-shadow: 0 -6px 20px rgba(0,0,0,0.1);
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  .footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .footer-section {
+    flex: 1;
+    min-width: 200px;
+  }
+  
+  .footer-section h5 {
+    margin-bottom: 12px;
+    font-weight: 600;
+  }
+  
+  .footer-section ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .footer-section ul li {
+    cursor: pointer;
+    margin-bottom: 8px;
+    transition: color 0.2s ease;
+  }
+  
+  .footer-section ul li:hover {
+    color: #00f5d4;
+  }
+  
+  .social-icons a {
+    display: inline-block;
+    margin-right: 12px;
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: opacity 0.3s;
+  }
+  
+  .social-icons a:hover {
+    opacity: 0.7;
+  }
+  
+  .footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.9rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    padding-top: 15px;
+  }
+  
